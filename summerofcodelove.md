@@ -1,21 +1,29 @@
-
 # Round 1
 
 MVP for deploy of hosted version
 
 ## Model planning
-
 * Reservation model:
- * move rate to reservation
+ * move reconcile.rate to reservation
+ * move/add billing related methods
+  * migrate PAID status to a function of Payments
+  * total_value() = total_nights() * rate
+  * bill_amount() = total_value() + Fees where fee.paid_by_house = False
+  * house_fees() = sum of Fees where fee.paid_by_house = True
+  * total_owed() = bill_amount() - Payments
+  * COMP or PAID = presence of Payment with that status
  * add an adminNote field
-* add AdminNote model
-* add Bill model
-* add Transaction model
+* Reconcile model
+ * rename to Payment
+ * convert from 1to1 to foreign key
 * add Fee model
 * add LocationFee model
 * add FeeCollection model
 * add FeeDistribution model 
-* data migration to map previous Reconcile objects —> {bills, transactions}
+* add AdminNote model
+
+## Data Migration
+* Every Reconcile.rate -> reservation.rate
 
 ## Views++
 
