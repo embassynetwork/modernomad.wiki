@@ -6,11 +6,13 @@ MVP for deploy of hosted version
 * Reservation model:
  * move reconcile.rate to reservation
  * move/add billing related methods
-  * migrate PAID status to a function of Payments
   * total_value() = total_nights() * rate
-  * bill_amount() = total_value() + Fees where fee.paid_by_house = False
+  * bill_amount() = total_value() + non_house_fees()
+  * non_house_fees() = Fees where fee.paid_by_house = False
   * house_fees() = sum of Fees where fee.paid_by_house = True
+  * to_house() = total_value() - house_fees()
   * total_owed() = bill_amount() - Payments
+  * migrate PAID status to a function of Payments
   * COMP or PAID = presence of Payment with that status
  * add an adminNote field
 * Reconcile model
