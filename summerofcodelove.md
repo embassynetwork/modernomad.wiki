@@ -9,11 +9,11 @@ MVP for deploy of hosted version
     * total_value() = total_nights() X rate
     * bill_amount() = total_value() + non_house_fees()
     * non_house_fees() = Fees where fee.paid_by_house = False
-    * house_fees() = sum of Fees where fee.paid_by_house = True
+    * house_fees() = Fees where fee.paid_by_house = True
     * to_house() = total_value() - house_fees()
     * total_owed() = bill_amount() - Payments
-    * migrate PAID status to a function of Payments
-    * COMP or PAID = presence of Payment with that status
+    * is_paid() = total_owed() == 0 OR presence of COMP or PAID Payment
+    * remove PAID status
  * add an adminNote field
 * Reconcile model
  * rename to Payment
