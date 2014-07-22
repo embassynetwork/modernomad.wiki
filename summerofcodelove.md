@@ -22,8 +22,7 @@ MVP for deploy of hosted version
 * add LocationFee model
 
 ## Data Migration
-    `
-		modernomad$ ./manage.py migrate
+    `modernomad$ ./manage.py migrate
 		 ! These migrations are in the database but not on disk:
 		    <core: 0028_auto__del_field_reconcile_custom_rate__add_field_reconcile_rate>
 		 ! I'm not trusting myself; either fix this yourself by fiddling
@@ -55,8 +54,7 @@ MVP for deploy of hosted version
 
 		    Type 'yes' to continue, or 'no' to cancel: yes
 
-		---->>> Go with 'yes'
-    `
+		---->>> Go with 'yes'`
 
 ## Django Groups -> Foreign Keys
   The single site system used Django Groups for house admins and residents.  We will need to manually assign these when we migrate.
