@@ -22,7 +22,7 @@ MVP for deploy of hosted version
 * add LocationFee model
 
 ## Data Migration
-    `modernomad$ ./manage.py migrate
+                 modernomad$ ./manage.py migrate
 		 ! These migrations are in the database but not on disk:
 		    <core: 0028_auto__del_field_reconcile_custom_rate__add_field_reconcile_rate>
 		 ! I'm not trusting myself; either fix this yourself by fiddling
