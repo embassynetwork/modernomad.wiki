@@ -7,7 +7,8 @@ MVP for deploy of hosted version
  * move reconcile.rate to reservation
  * move/add billing related methods
     * total_value() = total_nights() X rate
-    * bill_amount() = total_value() + non_house_fees()
+    * bill_amount() = sum of BillLineItems
+    * genearte_bill() = Add the BillLineItems for this reservation
     * non_house_fees() = Fees where fee.paid_by_house = False
     * house_fees() = Fees where fee.paid_by_house = True
     * to_house() = total_value() - house_fees()
@@ -18,6 +19,7 @@ MVP for deploy of hosted version
 * Reconcile model
  * rename to Payment
  * convert from 1to1 to foreign key
+* add BillLineItem model
 * add Fee model
 * add LocationFee model
 
@@ -82,7 +84,6 @@ MVP for deploy of hosted version
  * url forwarding/rewrites for subdomains
 * Production-proper deploy
  * use wsgi or whatever module so django and celery don't run in screen :-O
-
 
 # Future
 
