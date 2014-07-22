@@ -20,12 +20,41 @@ MVP for deploy of hosted version
  * convert from 1to1 to foreign key
 * add Fee model
 * add LocationFee model
-* add FeeCollection model
-* add FeeDistribution model 
-* add AdminNote model
 
 ## Data Migration
-* Every Reconcile.rate -> reservation.rate
+`modernomad$ ./manage.py migrate`
+ `! These migrations are in the database but not on disk:`
+    `<core: 0028_auto__del_field_reconcile_custom_rate__add_field_reconcile_rate>`
+ `! I'm not trusting myself; either fix this yourself by fiddling`
+ `! with the south_migrationhistory table, or pass --delete-ghost-migrations`
+ `! to South to have it delete ALL of these records (this may not be good).`
+
+`modernomad$ ./manage.py migrate --delete-ghost-migrations`
+`Running migrations for core:`
+ `- Migrating forwards to 0037_remove_payment_rate.`
+ `> core:0028_auto__del_rename_field_reconcile_rate`
+ `> core:0029_auto__add_location__add_field_reservation_location__add_field_room_loc`
+ `> core:0030_set_initial_location`
+ `- Migration 'core:0030_set_initial_location' is marked for no-dry-run.`
+ `> core:0031_auto__add_field_location_ssid__add_field_location_ssid_password__add_f`
+ `> core:0032_auto__del_field_location_stripe_public_key__del_field_location_mailgun`
+ `> core:0033_auto__add_field_userprofile_city`
+ `> core:0034_auto__add_field_location_latitude__add_field_location_longitude__add_f`
+ `> core:0035_reconcile_to_payment`
+ `> core:0036_rate_move`
+ `- Migration 'core:0036_rate_move' is marked for no-dry-run.`
+ `> core:0037_remove_payment_rate`
+`The following content types are stale and need to be deleted:`
+
+    `core | reconcile`
+
+`Any objects related to these content types by a foreign key will also`
+`be deleted. Are you sure you want to delete these content types?`
+`If you're unsure, answer 'no'.`
+
+    `Type 'yes' to continue, or 'no' to cancel: yes`
+
+`---->>> Go with 'yes'`
 
 ## Views++
 
