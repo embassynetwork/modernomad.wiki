@@ -23,8 +23,14 @@ MVP for deploy of hosted version
 * add Fee model
 * add LocationFee model
 
-## Data Migration
-		modernomad$ ./manage.py migrate
+## Database and Data Migration
+
+Starting with the non-centralized version of the DB from the SF embassy instance, 
+
+* save a copy of the database and keep it aside
+* then run the migrations for `core` app:
+
+		modernomad$ ./manage.py migrate core
 		 ! These migrations are in the database but not on disk:
 		    <core: 0028_auto__del_field_reconcile_custom_rate__add_field_reconcile_rate>
 		 ! I'm not trusting myself; either fix this yourself by fiddling
@@ -57,6 +63,13 @@ MVP for deploy of hosted version
 		    Type 'yes' to continue, or 'no' to cancel: yes
 
 		---->>> Go with 'yes'`
+
+* migrate Django-Gather: pull latest code (well, that should be from requirements.txt anyway). then:
+
+		./manage.py migrate gather --fake 0009
+		./manage.py migrate gather
+
+
 
 ## Django Groups -> Foreign Keys
   The single site system used Django Groups for house admins and residents.  We will need to manually assign these when we migrate.
