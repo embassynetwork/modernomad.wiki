@@ -70,7 +70,14 @@ Starting with the non-centralized version of the DB from the SF embassy instance
 		./manage.py migrate gather
 
 
+## Configuration updates
 
+* create at least one EventAdminGroup 
+* set lat long properly in location object. 
+* set header image
+* go through and correct the initial location's fields (lat/long (37.7739268,-122.4293259), descriptive text, etc.). 
+* 
+ 
 ## Django Groups -> Foreign Keys
   The single site system used Django Groups for house admins and residents.  We will need to manually assign these when we migrate.
 
