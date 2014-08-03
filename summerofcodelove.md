@@ -2,6 +2,42 @@
 
 MVP for deploy of hosted version
 
+
+Milestone 1: Embassy SF is running on this codebase
+
+   * Network level content and templates
+      * landing page
+      * about text (learn more)
+      * location page styling and links to external
+   * Embassy SF
+      * location landing page content
+      * announcements field
+      * stay page text
+      * front page stay text
+      * fix/check residents page
+   * update receipt emails to include fees
+   * fix layout of the totals column on reservation page
+   * fix registration redirect for events and reservations
+   * production/testing:
+      * postgres
+         * possibly db concatenation (reservations and accounts)
+      * gnunicorn
+      * supervisor
+      * email testing
+      * legit backups (tarsnap??)
+
+
+Milestone 2:
+
+   * manage page layout
+   * availability object
+   * add ability to view receipts on own reservations
+   * options:
+
+      * django-comlink
+      * usa-e-pay
+      * cool lock hacking
+
 ## Model planning
 * Reservation model:
  * move reconcile.rate to reservation
