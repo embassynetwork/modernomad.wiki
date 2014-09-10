@@ -9,4 +9,5 @@ Use this simple script to NOT spam everyone AND login as anyone:
 		for u in User.objects.all():
 		   u.email='jsayles@gmail.com'
 		   u.set_password('password')
+		   u.profile.customer_id = 'blah'
 		   u.save()
