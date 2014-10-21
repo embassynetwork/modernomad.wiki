@@ -6,7 +6,6 @@
   * address
   * latitude
   * longitude
-  * image
   * max_reservation_days
   * welcome_email_days_ahead
   * house_access_code
@@ -20,7 +19,8 @@
   * email_subject_prefix
   * check_out
   * check_in 
-* Edit Content pages
+
+* Edit Theme/Content pages
   * short_description
   * Flat Pages
   * Flat Page Menus
@@ -28,7 +28,10 @@
   * front_page_stay
   * front_page_participate
   * announcement
+  * image
+
 * Edit users
   * house_admins
   * residents
+
 * Edit Email Templates
