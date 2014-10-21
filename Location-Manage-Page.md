@@ -3,7 +3,6 @@
 * Edit Settings
   * name
   * slug
-  * short_description
   * address
   * latitude
   * longitude
@@ -22,6 +21,7 @@
   * check_out
   * check_in 
 * Edit Content pages
+  * short_description
   * Flat Pages
   * Flat Page Menus
   * stay_page
