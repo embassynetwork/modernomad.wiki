@@ -23,16 +23,21 @@
 
 Support for defining and managing custom membership offerings per community. 
 
-* new manage pages for creating, viewing and editing memberships
-* automated recurring membership payments
+* new manage pages for creating, viewing and editing memberships types
+* new manage pages for creating and managing individual memberships
+ * managing failed payments, re-submitting payment, canceling or updating membership types
+* automated recurring membership payments (celery tasks)
 * membership payments summary page for community admins
 * profile page access to viewing and managing your own memberships, payment history and payment confirmations. 
 * policies around creating new and canceling memberships (admin-managed to begin) 
 * potentially create ability to have multiple credit cards on file for your profile?
+* on-site sign in page
+  * tracking sign ins?
+* extend auto-generated email lists to incorporate members. members@ list, everyone@ list to cross multiple groups?
 
 
 ### Group reservations
-*Target: end of ?? 2015 *
+*Target: end of October 2015 *
 Group reservations are very awkward currently. Several communities frequently have to deal with this by manually making reservations under admin accounts and finagling the bill onto one of several reservations while comping the rest. It's time consuming and also confusing from an occupancy analysis, billing and communications standpoint. 
 
 * ability to create and manage multiple reservations under one bill and one coordinator account. 
