@@ -37,7 +37,7 @@ Support for defining and managing custom membership offerings per community.
 
 
 ### Group reservations
-*Target: end of October 2015 *
+*Target: end of October 2015*
 
 Group reservations are very awkward currently. Several communities frequently have to deal with this by manually making reservations under admin accounts and finagling the bill onto one of several reservations while comping the rest. It's time consuming and also confusing from an occupancy analysis, billing and communications standpoint. 
 
