@@ -1,6 +1,6 @@
 ### Vagrant Setup
 
-1.  Download and install the latest Virtual Box **currently 5.0.14**:  https://www.virtualbox.org
+1. Download and install the latest Virtual Box **currently 5.1.2**:  https://www.virtualbox.org
 
 2. Download and install Vagrant client: http://www.vagrantup.com/
 
