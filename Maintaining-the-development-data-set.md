@@ -13,10 +13,16 @@ You will then automatically have one location, Treehouse, which has a few reserv
 * User:  test@embassynetwork.com
 * Pass:  password
 
-######  To Make Migrations and Change Data to Initial Data
+######  To Make Migrations to Existing Data
 
 1. Run `bootstrap.sh` to clear your database of any extraneous data.
-1. 
+1. Make changes to your database models
+1. Run `./manage.py schemamigration <app_name> --auto`
+1. Run `./manage.py migration <app_name>`
+1. Run `./scripts/dumpdata.sh`
+1. Run `./scripts/bootstrap.sh`
+1. Fix any errors with the bootstrap process
+1. Run a `git diff` to verify your changes are as you expect.
 
 ######  To Add Data to Initial Data
 
