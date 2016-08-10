@@ -13,6 +13,11 @@ You will then automatically have one location, Treehouse, which has a few reserv
 * User:  test@embassynetwork.com
 * Pass:  password
 
+######  To Make Migrations and Change Data to Initial Data
+
+1. Run `bootstrap.sh` to clear your database of any extraneous data.
+1. 
+
 ######  To Add Data to Initial Data
 
 1. Run `bootstrap.sh` to clear your database of any extraneous data.
